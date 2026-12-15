@@ -138,3 +138,9 @@ logs/
 tmp/
 temp/
 .tmp/
+
+# Prevent committed .env files
+.env*
+*.env
+!.env*.example
+!*.env.example
